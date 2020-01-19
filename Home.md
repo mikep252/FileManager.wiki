@@ -10,6 +10,8 @@ Controls :
 5. Refresh
 6. Quit 
 
+![Main](https://github.com/mikep252/FileManager/blob/master/Photo/new%20folder.jpg?raw=true)
+
 https://github.com/mikep252/FileManager/blob/master/Photo/new%20folder.jpg?raw=true
 https://github.com/mikep252/FileManager/blob/master/Photo/main.jpg?raw=true
 https://github.com/mikep252/FileManager/blob/master/Photo/grid_list.jpg?raw=true
